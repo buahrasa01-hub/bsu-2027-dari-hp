@@ -1,6 +1,6 @@
 # Panduan Cek BSU dari HP
 
-Video pendamping: (menyusul) — channel Bu Ah.
+Video pendamping: https://youtu.be/WmUWbJyOQhU — channel Bu Ah.
 Status informasi: per **1 Januari 2027**. Ketentuan dapat berubah;
 yang berlaku adalah pengumuman resmi Kemnaker.
 

@@ -3,7 +3,7 @@
 Panduan tertulis pendamping tutorial YouTube channel **Bu Ah**:
 "Cara Cek BSU 2027 dari HP — Situs Resmi Kemnaker, Gratis, Anti Link Palsu".
 
-Video: (menyusul)
+Video: https://youtu.be/WmUWbJyOQhU
 
 ## Status jujur per 1 Januari 2027
 
